@@ -6,44 +6,65 @@ const WorkoutSessions = () => {
       <div className="wrapper">
         <h1>TOP WORKOUT SESSION</h1>
         <p>
-          Lorem ipsum dolor sit amet consectetur adipisicing elit. Consequatur,
-          quisquam. Eaque alias, blanditiis quidem maiores illo unde ipsam!
+          Push your limits and unleash your strength with our high-intensity
+          workout programs designed for maximum results.
         </p>
         <img src="/img5.jpg" alt="workout" />
       </div>
+
       <div className="wrapper">
         <h1>FEATURED BOOTCAMPS</h1>
         <p>
-          Lorem ipsum dolor sit amet consectetur adipisicing elit. Corrupti
-          impedit quasi sunt amet rerum accusamus odio eveniet unde?
+          Join our specialized bootcamps to build endurance, burn fat, and gain
+          muscle in a motivating group environment.
         </p>
+
         <div className="bootcamps">
           <div>
-            <h4>Lorem ipsum dolor sit amet, consectetur adipisicing elit.</h4>
+            <h4>Full Body Strength Training</h4>
             <p>
-              Lorem ipsum dolor sit amet consectetur adipisicing elit. Culpa
-              saepe repellendus nemo sit facere ipsam!
+              A power-packed session focusing on all major muscle groups to help
+              you get stronger and leaner.
             </p>
           </div>
+
           <div>
-            <h4>Lorem ipsum dolor sit amet, consectetur adipisicing elit.</h4>
+            <h4>HIIT Cardio Blast</h4>
             <p>
-              Lorem ipsum dolor sit amet consectetur adipisicing elit. Culpa
-              saepe repellendus nemo sit facere ipsam!
+              Burn calories fast with high-intensity interval training for
+              improved stamina and endurance.
             </p>
           </div>
+
           <div>
-            <h4>Lorem ipsum dolor sit amet, consectetur adipisicing elit.</h4>
+            <h4>Core & Abs Shred</h4>
             <p>
-              Lorem ipsum dolor sit amet consectetur adipisicing elit. Culpa
-              saepe repellendus nemo sit facere ipsam!
+              Sculpt your midsection with targeted exercises for a strong and
+              defined core.
             </p>
           </div>
+
           <div>
-            <h4>Lorem ipsum dolor sit amet, consectetur adipisicing elit.</h4>
+            <h4>Functional Fitness Bootcamp</h4>
             <p>
-              Lorem ipsum dolor sit amet consectetur adipisicing elit. Culpa
-              saepe repellendus nemo sit facere ipsam!
+              Improve strength, balance, and mobility with workouts inspired by
+              real-life movements.
+            </p>
+          </div>
+
+          <div>
+            <h4>Yoga Flex & Flow</h4>
+            <p>
+              Enhance flexibility, reduce stress, and improve posture with a mix
+              of yoga flows and stretching.
+            </p>
+          </div>
+
+          <div>
+            <h4>Boxing & Conditioning</h4>
+            <p>
+              Build power, speed, and endurance through boxing drills and
+              high-intensity conditioning exercises.
             </p>
           </div>
         </div>

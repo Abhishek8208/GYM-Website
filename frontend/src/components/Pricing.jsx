@@ -25,7 +25,7 @@ const Pricing = () => {
   ];
   return (
     <section className="pricing">
-      <h1>ELITE EDGE FITNESS PLANS</h1>
+      <h1>WORKOUT WARRIORS FITNESS PLANS</h1>
       <div className="wrapper">
         {pricing.map((element) => {
           return (
@@ -42,7 +42,7 @@ const Pricing = () => {
                   <Check /> Equipment
                 </p>
                 <p>
-                  <Check /> All Day Fre Training
+                  <Check /> All Day Free Training
                 </p>
                 <p>
                   <Check /> Free Restroom
